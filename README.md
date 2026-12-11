@@ -1,13 +1,6 @@
 
 # Sunrise Multispeciality Hospital – AI Research & Decision Support Project
 
-**Project:** AI Applications in Healthcare Management  
-**Organisation:** Sunrise Multispeciality Hospital  
-**Prepared for:** Dr. Kavita Bedi, Chief Executive Officer  
-**Author:** ATHRV ARORA  
-**Year:** 2026
-
----
 
 ## 1. Project Overview
 
